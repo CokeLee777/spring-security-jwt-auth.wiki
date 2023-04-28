@@ -1,5 +1,3 @@
-# Welcome to the spring-security-jwt-auth wiki!
-
 ## ✔️ Commit Convention
 
 ```txt
@@ -102,5 +100,3 @@ ex) Footer에 fixes: #1 이라고 작성하고 commit을 할 경우 자동으로
 #   related to   : 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)  
 #   ex) fixes: #47 related to: #32, #21  
 ```
-
-## ✔️ Code Convention
