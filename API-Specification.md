@@ -13,6 +13,14 @@
 |409 CONFLICT|리소스 충돌(자원 중복 등)|
 |500 INTERNAL SERVER ERROR|서버 내부 오류|
 
+> **Response Fields**
+
+|Location|Name|Type|Description|Required|
+|---|---|---|---|---|
+|Body|code|String|오류 코드|true|
+|Body|message|String|오류 메시지|true|
+|Body|detail|String|오류 세부사항|true|
+
 ### [POST] `{protocol}://{domain}:{port}/sign-up`
 
 > **Description**
@@ -33,6 +41,7 @@
 |---|---|---|---|---|
 |Body|code|String|결과 코드|true|
 |Body|message|String|결과 메시지|true|
+|Body|data|JSON|데이터|false|
 
 ### [POST] `{protocol}://{domain}:{port}/sign-in`
 
@@ -55,3 +64,4 @@
 |Header|Set-Cookie|String|JWT Refresh Token|true|
 |Body|code|String|결과 코드|true|
 |Body|message|String|결과 메시지|true|
+|Body|data|JSON|데이터|false|
