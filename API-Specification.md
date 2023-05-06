@@ -10,6 +10,7 @@
 |401 UNAUTHORIZED|비인증 상태|
 |403 FORBIDDEN|인가 오류(허용되지 않은 자원에 접근 등)|
 |404 NOT FOUND|리소스가 존재하지 않음|
+|415 UNSUPPORTED MEDIA TYPE|컨텐츠 타입이 부적절함|
 |409 CONFLICT|리소스 충돌(자원 중복 등)|
 |500 INTERNAL SERVER ERROR|서버 내부 오류|
 
