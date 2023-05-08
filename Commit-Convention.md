@@ -44,7 +44,7 @@ footer(생략 가능) -> 꼬리말
 
 ### 📌 Footer Rule
 
-1. 유형: #이슈 번호의 형식으로 작성
+1. 유형 #이슈 번호의 형식으로 작성(유형 다음에 콜론(:)이 오면 안된다.)
 2. 이슈 트래커 ID를 작성
 3. 여러개의 이슈 번호는 ,로 구분
 4. 이슈 트래커 유형은 아래와 같다
@@ -56,8 +56,8 @@ footer(생략 가능) -> 꼬리말
 |ref:|참조할 이슈가 있을 때 사용|
 |related to:|해당 커밋에 관련된 이슈 번호(아직 해결되지 않은 경우)|
 
-ex) Footer에 fixes: #1 이라고 작성하고 commit을 할 경우 자동으로 issue #1와 매칭이 된다.
-또한, resolves: #1으로 이슈를 해결했다고 명시하면 그 이슈는 사라진다.
+ex) Footer에 fixes #1 이라고 작성하고 commit을 할 경우 자동으로 issue #1와 매칭이 된다.
+또한, resolves #1으로 이슈를 해결했다고 명시하면 그 이슈는 사라진다.
 
 ### 📝 Commit Template
 
@@ -98,5 +98,5 @@ ex) Footer에 fixes: #1 이라고 작성하고 commit을 할 경우 자동으로
 #   resolves     : 이슈 해결했을 때 사용  
 #   ref          : 참고할 이슈가 있을 때 사용  
 #   related to   : 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)  
-#   ex) fixes: #47 related to: #32, #21  
+#   ex) fixes #47 related to #32, #21  
 ```
