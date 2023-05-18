@@ -62,7 +62,7 @@
 |Location|Name|Type|Description|Required|
 |---|---|---|---|---|
 |Header|Authorization|String|JWT Access Token|true|
-|Header|Set-Cookie|String|JWT Refresh Token|true|
+|Cookie|Authorization|String|JWT Refresh Token|true|
 |Body|code|String|결과 코드|true|
 |Body|message|String|결과 메시지|true|
 |Body|data|JSON|데이터|false|
