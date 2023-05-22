@@ -22,7 +22,7 @@
 |Body|message|String|오류 메시지|true|
 |Body|detail|String|오류 세부사항|true|
 
-### [POST] `{protocol}://{domain}:{port}/sign-up`
+### [POST] `{protocol}://{domain}:{port}/users/sign-up`
 
 > **Description**
 
@@ -44,7 +44,7 @@
 |Body|message|String|결과 메시지|true|
 |Body|data|JSON|데이터|false|
 
-### [POST] `{protocol}://{domain}:{port}/sign-in`
+### [POST] `{protocol}://{domain}:{port}/users/sign-in`
 
 > **Description**
 
