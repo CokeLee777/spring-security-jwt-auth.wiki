@@ -66,3 +66,20 @@
 |Body|code|String|결과 코드|true|
 |Body|message|String|결과 메시지|true|
 |Body|data|JSON|데이터|false|
+
+사용자 로그아웃
+
+> **Request Fields**
+
+|Location|Name|Type|Description|Required|
+|---|---|---|---|---|
+|Header|Authorization|String|JWT Access Token|true|
+|Cookie|Authorization|String|JWT Refresh Token|true|
+
+> **Response Fields**
+
+|Location|Name|Type|Description|Required|
+|---|---|---|---|---|
+|Body|code|String|결과 코드|true|
+|Body|message|String|결과 메시지|true|
+|Body|data|JSON|데이터|false|
