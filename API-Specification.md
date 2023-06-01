@@ -67,6 +67,8 @@
 |Body|message|String|결과 메시지|true|
 |Body|data|JSON|데이터|false|
 
+### [GET] `{protocol}://{domain}:{port}/users/sign-out`
+
 사용자 로그아웃
 
 > **Request Fields**
