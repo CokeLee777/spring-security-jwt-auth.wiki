@@ -69,6 +69,8 @@
 
 ### [GET] `{protocol}://{domain}:{port}/users/sign-out`
 
+> **Description**
+
 사용자 로그아웃
 
 > **Request Fields**
