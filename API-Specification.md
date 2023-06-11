@@ -6,6 +6,7 @@
 |---|---|
 |200 OK|성공|
 |201 CREATED|생성|
+|304 MOVED PERMENANTLY|영구적인 리다이렉션|
 |400 BAD REQUEST|잘못된 요청|
 |401 UNAUTHORIZED|비인증 상태|
 |403 FORBIDDEN|인가 오류(허용되지 않은 자원에 접근 등)|
